@@ -1,0 +1,17 @@
+<!-- an index page that displays all of the posts -->
+{% extends "layout.html" %}
+
+{% block content %}
+
+<h2>Posts</h2>
+
+{% for p in posts %}
+    <div class="one-post">
+        <p><strong>{{p["name"]}}</strong></p>
+        <p>{{p["content"]}}</p>
+    </div>
+{% endfor %}
+
+<a href="/message">Post a message!</a>
+
+{% endblock %}

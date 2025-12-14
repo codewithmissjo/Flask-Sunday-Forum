@@ -1,0 +1,17 @@
+{% extends "layout.html" %}
+
+{% block content %}
+
+<h2>Post a message!</h2>
+
+<form method="POST" action="/do-post">
+<label>Name</label><br>
+<input type="text" name="username">
+<br><br>
+<label>Message</label><br>
+<textarea name="message"></textarea>
+<br><br>
+<input type="submit">
+</form>
+
+{% endblock %}
